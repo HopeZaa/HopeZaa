@@ -7,9 +7,9 @@
 
 <img src="assets/stack.svg" width="100%" alt="Tech stack: C, C++, C#, Python, JavaScript, TypeScript, React, Swift, HTML5, CSS3." />
 
-<img src="assets/stats.svg" width="100%" alt="Public repository snapshot: Commits: 40, Repos: 17, Days active: 14, Stars: 1, Forks: 0. Language counts are by repository." />
+<img src="assets/stats.svg" width="100%" alt="GitHub statistics: Commits: 38, Repos: 17, Days active: 22, Stars: 1, Forks: 0. Language share by public repository." />
 
-<img src="assets/activity.svg" width="100%" alt="Public default-branch commit activity (snapshot, not full GitHub contributions)." />
+<img src="assets/activity.svg" width="100%" alt="GitHub contribution activity: 52 contributions in the past 365 days." />
 
 <img src="assets/projects-title.svg" width="100%" alt="Featured projects" />
 
@@ -31,4 +31,4 @@
 
 <img src="assets/footer.svg" width="100%" alt="Terminal-style progress bar and motto." />
 
-<!-- Source: public GitHub repositories, commits and current profile; snapshot 23 Dec 2026. Stats are observed public default-branch commits, not total GitHub contributions. Devicon icons: https://github.com/devicons/devicon (MIT). SVG animations are declarative and support reduced motion. -->
+<!-- Stats and activity are refreshed hourly by GitHub Actions from the GitHub API. Languages: public repositories by primary language. Devicon icons: https://github.com/devicons/devicon (MIT). SVG animations support reduced motion. -->
