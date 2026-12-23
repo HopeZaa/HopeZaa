@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 210 56" width="210" height="56" role="img"><title>social-contact</title><desc>social-contact</desc><style>
+svg {font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;}
+.tile {transform-box:fill-box;transform-origin:center;animation:assemble 14s cubic-bezier(.2,.65,.25,1) var(--d,0s) infinite;}
+.reveal {transform-box:fill-box;transform-origin:center;animation:reveal 14s ease var(--d,0s) infinite;}
+.scan {animation:scan 6s ease-in-out infinite;}
+.cursor {animation:cursor 1.1s step-end infinite;}
+.line {stroke-dasharray:1000;stroke-dashoffset:0;animation:draw 14s ease var(--d,0s) infinite;}
+@keyframes assemble {0%,2% {opacity:0;transform:translate(var(--dx,0px),var(--dy,0px)) scale(.22)} 12%,87% {opacity:1;transform:translate(0,0) scale(1)} 97%,100% {opacity:0;transform:translate(0,0) scale(.36)}}
+@keyframes reveal {0%,3% {opacity:0;transform:translateY(8px)} 13%,88% {opacity:1;transform:translateY(0)} 97%,100% {opacity:0;transform:translateY(0)}}
+@keyframes draw {0%,3% {stroke-dashoffset:1000;opacity:0} 17%,87% {stroke-dashoffset:0;opacity:1} 98%,100% {stroke-dashoffset:0;opacity:0}}
+@keyframes scan {0%,100% {opacity:.0} 40%,55% {opacity:.6}}
+@keyframes cursor {50% {opacity:0}}
+@media(prefers-reduced-motion:reduce) {.tile,.reveal,.scan,.cursor,.line{animation:none!important;opacity:1;transform:none;stroke-dashoffset:0}}
+</style><rect width="210" height="56" fill="#0d1117"/><g class="reveal" style="--d:0.69s"><rect x="9.00" y="12.00" width="28.00" height="28.00" rx="5" fill="#2b1820" /><text x="23" y="33" font-size="20" fill="#f34b4f" font-weight="700" text-anchor="middle" >@</text><text x="45" y="26" font-size="13" fill="#e6edf3" font-weight="700" text-anchor="start" >Email</text><text x="45" y="42" font-size="10.3" fill="#8b949e" font-weight="400" text-anchor="start" >Contact</text></g></svg>
