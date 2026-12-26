@@ -7,7 +7,7 @@
 
 <img src="assets/stack.svg" width="100%" alt="Tech stack: C, C++, C#, Python, JavaScript, TypeScript, React, Swift, HTML5, CSS3." />
 
-<img src="assets/stats.svg" width="100%" alt="GitHub statistics: Commits: 51, Repos: 18, Days active: 24, Stars: 1, Forks: 0. Language share by public repository." />
+<img src="assets/stats.svg" width="100%" alt="GitHub statistics: Commits: 51, Repos: 17, Days active: 24, Stars: 1, Forks: 0. Language share by public repository." />
 
 <img src="assets/activity.svg" width="100%" alt="GitHub contribution activity: 66 contributions in the past 365 days." />
 
